@@ -1,0 +1,131 @@
+#profile-page {
+  max-width: 1160px;
+  min-height: 62vh;
+  margin: 154px auto 0;
+  padding: 36px 24px 72px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.pr-head h1 {
+  font-size: 28px;
+  color: #182b2a;
+}
+
+.pr-head p {
+  font-size: 14px;
+  color: #5c6968;
+}
+
+.pr-forms-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+  align-items: start;
+}
+
+.pr-card {
+  padding: 24px;
+  background: #fff;
+  border: 1px solid #e4ebe9;
+  border-radius: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.pr-card h2 {
+  font-size: 19px;
+  color: #182b2a;
+}
+
+.pr-card label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #344442;
+}
+
+.pr-card input,
+.pr-card textarea {
+  padding: 11px 13px;
+  border-radius: 10px;
+  border: 1px solid #d5dfdd;
+  background: #fbfcfc;
+  font-size: 14px;
+  outline: none;
+}
+
+.pr-card input:focus,
+.pr-card textarea:focus {
+  border-color: #e65b42;
+  background: #fff;
+}
+
+.pr-card button {
+  align-self: flex-start;
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: 0;
+  background: linear-gradient(135deg, #e65b42, #c94331);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.pr-err {
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: #fff0ee;
+  color: #a52b23;
+  font-size: 13.5px;
+}
+
+.pr-ok {
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: #eaf7f0;
+  color: #17684d;
+  font-size: 13.5px;
+}
+
+.pr-saved {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.pr-saved h2 {
+  font-size: 22px;
+  color: #182b2a;
+}
+
+.pr-fav-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+.pr-empty {
+  padding: 28px;
+  background: #fff;
+  border: 1px solid #e4ebe9;
+  border-radius: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.pr-empty a {
+  color: #c94331;
+  font-weight: 600;
+}
+
+.pr-muted {
+  color: #5c6968;
+}

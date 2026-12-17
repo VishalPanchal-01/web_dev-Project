@@ -1,0 +1,126 @@
+#contact {
+    margin-top: 160px;
+    min-height: 64vh;
+    display: grid;
+    place-items: center;
+    padding: 48px 20px 72px;
+    background:
+        radial-gradient(ellipse at 88% 16%, rgba(43, 119, 105, 0.13), transparent 36%),
+        linear-gradient(135deg, #f3f8f6 0%, #fff8f5 100%);
+}
+
+#contact form {
+    width: min(100%, 620px);
+    padding: clamp(26px, 5vw, 44px);
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+    background: rgba(255, 255, 255, 0.96);
+    border: 1px solid rgba(31, 41, 55, 0.08);
+    border-radius: 24px;
+    box-shadow: 0 24px 70px rgba(31, 41, 55, 0.11);
+}
+
+#contacttitle {
+    color: #182b2a;
+    font-size: clamp(30px, 6vw, 38px);
+    font-weight: 600;
+    letter-spacing: -1.2px;
+}
+
+#contact form > p {
+    margin: 0;
+    color: #64706f;
+    font-size: 14px;
+}
+
+#contact form > p[role="status"] {
+    padding: 11px 14px;
+    color: #17684d;
+    background: #eaf7f0;
+    border-radius: 10px;
+}
+
+#contact form > p[role="alert"] {
+    padding: 11px 14px;
+    color: #a52b23;
+    background: #fff0ee;
+    border-radius: 10px;
+}
+
+#contact .list {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+#contact .list label {
+    color: #344442;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+#contact .list input,
+#contact .list textarea {
+    width: 100%;
+    padding: 13px 15px;
+    color: #182b2a;
+    background: #fbfcfc;
+    border: 1px solid #d9e1df;
+    border-radius: 12px;
+    outline: none;
+    font: inherit;
+    transition: border-color 160ms ease, box-shadow 160ms ease, background 160ms ease;
+}
+
+#contact .list textarea {
+    min-height: 145px;
+    resize: vertical;
+}
+
+#contact .list input:focus,
+#contact .list textarea:focus {
+    background: #fff;
+    border-color: #2b7769;
+    box-shadow: 0 0 0 4px rgba(43, 119, 105, 0.13);
+}
+
+#contactbtn {
+    min-height: 50px;
+    margin-top: 4px;
+    padding: 12px 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    color: #fff;
+    background: linear-gradient(135deg, #2b7769, #205d53);
+    border: 0;
+    border-radius: 12px;
+    box-shadow: 0 10px 20px rgba(32, 93, 83, 0.2);
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 160ms ease, box-shadow 160ms ease, opacity 160ms ease;
+}
+
+#contactbtn:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 25px rgba(32, 93, 83, 0.28);
+}
+
+#contactbtn:focus-visible {
+    outline: 3px solid rgba(43, 119, 105, 0.3);
+    outline-offset: 3px;
+}
+
+#contactbtn:disabled {
+    opacity: 0.7;
+    cursor: wait;
+}
+
+#contactbtn svg {
+    width: 20px;
+    height: 20px;
+}

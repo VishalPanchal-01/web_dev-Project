@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --brand: #e65b42;
+  --brand-dark: #c94331;
+  --teal: #2b7769;
+  --ink: #182b2a;
+  --muted: #5c6968;
+  --border: #dfe6e4;
+  --bg: #f7f9f8;
+  --surface: #ffffff;
+  --nav-height: 154px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+#Nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 50;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}

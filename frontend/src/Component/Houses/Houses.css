@@ -1,0 +1,104 @@
+#houses {
+  width: 100%;
+  max-width: 1280px;
+  min-height: 60vh;
+  margin: 154px auto 0;
+  padding: 32px 24px 64px;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.houses-header h1 {
+  font-size: 28px;
+  font-weight: 600;
+  color: #182b2a;
+}
+
+.houses-header p {
+  font-size: 14px;
+  color: #5c6968;
+  margin-top: 2px;
+}
+
+.houses-filters {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+  gap: 12px;
+  align-items: end;
+  padding: 16px;
+  background: #ffffff;
+  border: 1px solid #e4ebe9;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(24, 43, 42, 0.04);
+}
+
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.filter-group label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #485755;
+}
+
+.filter-group input,
+.filter-group select {
+  width: 100%;
+  padding: 9px 12px;
+  border: 1px solid #d5dfdd;
+  border-radius: 10px;
+  font-size: 13.5px;
+  background: #fbfcfc;
+  color: #182b2a;
+  outline: none;
+}
+
+.filter-group input:focus,
+.filter-group select:focus {
+  border-color: #e65b42;
+  background: #fff;
+}
+
+.filter-reset {
+  padding: 10px 16px;
+  border-radius: 10px;
+  border: 1px solid #d5dfdd;
+  background: #f5f8f7;
+  color: #182b2a;
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 140ms ease;
+}
+
+.filter-reset:hover {
+  background: #e9efed;
+}
+
+.houses-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+.house-feedback {
+  padding: 24px;
+  background: #ffffff;
+  border: 1px solid #e4ebe9;
+  border-radius: 14px;
+  color: #344442;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.house-error {
+  color: #a52b23;
+  background: #fff0ee;
+  border-color: #f4ccc6;
+}
